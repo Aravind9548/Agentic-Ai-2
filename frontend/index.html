@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic AI</title>
+    <link href="./assets/css/style.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-white min-h-screen">
+    <nav class="bg-gray-800 p-4 flex justify-between items-center">
+        <h1 class="text-xl font-bold">Agentic AI</h1>
+        <button id="logout-button" class="px-4 py-2 font-semibold text-white bg-red-600 rounded-md hover:bg-red-700">Logout</button>
+    </nav>
+    <main class="p-8">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl font-bold mb-6 text-center">Give me a task</h2>
+           <form id="agent-form" class="bg-gray-800 rounded-lg p-2 shadow-lg">
+    <div class="flex items-center w-full">
+        <input type="text" id="prompt" placeholder="e.g., 'Buy the book The Great Gatsby'"
+            class="w-full bg-transparent text-white px-4 py-3 focus:outline-none">
+        <button type="submit"
+            class="px-6 py-3 font-bold text-white bg-indigo-600 rounded-md hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            Run
+        </button>
+    </div>
+    <div class="flex items-center justify-end mt-2 pr-4">
+        <label for="dry-run-toggle" class="mr-2 text-sm text-gray-400">Dry Run</label>
+        <input type="checkbox" id="dry-run-toggle" checked 
+               class="form-checkbox h-5 w-5 text-indigo-600 bg-gray-700 border-gray-600 rounded focus:ring-indigo-500">
+    </div>
+</form>
+            <div id="response-container" class="mt-8 p-6 bg-gray-800 rounded-lg shadow-lg hidden">
+                <h3 class="text-xl font-bold mb-4">Agent Response:</h3>
+                <pre class="bg-gray-900 p-4 rounded-md text-green-300 whitespace-pre-wrap"><code id="response-output"></code></pre>
+            </div>
+        </div>
+    </main>
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
+<nav class="bg-gray-800 p-4 flex justify-between items-center">
+    <div>
+        <h1 class="text-xl font-bold inline">Agentic AI</h1>
+        <a href="./profile.html" class="ml-4 text-indigo-400 font-semibold">My Profile</a>
+    </div>
+    <button id="logout-button" class="px-4 py-2 font-semibold text-white bg-red-600 rounded-md hover:bg-red-700">Logout</button>
+</nav>

@@ -1,0 +1,27 @@
+version: '3.8'
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.debug
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./.env
+    # This connects the backend to the browser container's network
+    depends_on:
+      - browser
+    networks:
+      - agent_network
+
+  browser:
+    image: browserless/chrome
+    ports:
+      # This exposes the port to view the live browser session
+      - "3000:3000"
+    networks:
+      - agent_network
+
+networks:
+  agent_network:
+    driver: bridge
